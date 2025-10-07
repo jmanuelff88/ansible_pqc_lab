@@ -1,0 +1,9 @@
+openssl_oqs_repo: https://github.com/open-quantum-safe/openssl.git
+openssl_oqs_branch: OQS-OpenSSL_1_1_1-stable
+openssl_oqs_dir: /opt/openssl-oqs
+nginx_source_url: "http://nginx.org/download/nginx-{{ nginx_version }}.tar.gz"
+nginx_build_dir: /opt/nginx_build
+backend_upstream_host: 192.168.56.101
+backend_upstream_port: 443
+cert_path: /etc/nginx/certs/server.crt
+key_path: /etc/nginx/certs/server.key
